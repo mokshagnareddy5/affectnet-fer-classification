@@ -1,0 +1,13 @@
+# Dataset folders (too large for GitHub)
+archive (3)/
+results/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
